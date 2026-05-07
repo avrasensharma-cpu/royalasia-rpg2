@@ -1,0 +1,17 @@
+{
+  "name": "RoyalAsia RPG",
+  "short_name": "RoyalAsia",
+  "description": "Cloud-Synced Focus RPG",
+  "start_url": "rpg.html",
+  "display": "standalone",
+  "background_color": "#0d0208",
+  "theme_color": "#00ff41",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3069/3069186.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
